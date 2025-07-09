@@ -56,7 +56,7 @@ I am an enthusiastic **BICT** undergraduate at **University of Ruhuna** with a s
 
 ### 💡 What I’m Working On
 - Building full-stack web and mobile applications to strengthen my **Flutter**, **Java**, and **React** skills.
-- Enhancing my problem-solving abilities on **HackerRank** with **algorithms** and **data structures** challenges.
+- Enhancing my problem-solving abilities on **leetcode** with **algorithms** and **data structures** challenges.
 
 ---
 

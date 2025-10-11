@@ -7,16 +7,16 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=4F8EDC&height=120&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=30&fontAlign=50&fontColor=FFFFFF" alt="capsule banner"/>
 </p>
 
----
+
 
 <p align="center">
   <b>BICT Undergraduate @ University of Ruhuna</b><br>
   <i>Building user-centric software for web, mobile, and desktop.</i>
 </p>
 
----
 
-## 🛠️ Skills
+
+
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="35"/>
@@ -46,7 +46,7 @@
 </p>
 
 
-## 📊 GitHub Stats
+
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Mohamed-Irfan-git&show_icons=true&theme=radical&count_private=true" height="170"/>
@@ -62,7 +62,6 @@
 - <b>Spring Boot</b> & Microservices (Kafka, Kubernetes)  
 - Problem solving on <b>LeetCode</b>
 
----
 
 ## 🌟 Featured Projects
 
@@ -72,7 +71,7 @@
   </a>
 </div>
 
----
+
 
 ## 📫 Connect
 
@@ -82,6 +81,5 @@
   <a href="https://github.com/Mohamed-Irfan-git"><img src="https://img.shields.io/badge/GitHub-%2312100E?style=flat&logo=github" alt="GitHub"/></a>
 </p>
 
----
 
 <p align="center"><i>Let's connect and create something meaningful! 🚀</i></p>

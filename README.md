@@ -19,7 +19,6 @@
 ## 🛠️ Skills
 
 <p align="center">
-  <!-- Core Skills -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="35"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="35"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="35"/>
@@ -35,6 +34,10 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="35"/>
 
 
+
+
+
+
   
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" alt="Markdown" width="35"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="35"/>
@@ -45,7 +48,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="38"/>
 </p>
 
----
 
 ## 📊 GitHub Stats
 
@@ -54,7 +56,7 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Irfan-git&layout=compact&theme=radical&langs_count=8" height="170"/>
 </p>
 
----
+
 
 ## 🚀 Current Focus
 
@@ -67,11 +69,11 @@
 
 ## 🌟 Featured Projects
 
-<p align="center">
+<div align="center">
   <a href="https://github.com/Mohamed-Irfan-git?tab=repositories&q=&type=&language=&sort=stargazers">
     <img src="https://github-profile-trophy.vercel.app/?username=Mohamed-Irfan-git&theme=flat&margin-w=15&margin-h=15&column=7" alt="Trophy"/>
   </a>
-</p>
+</div>
 
 ---
 

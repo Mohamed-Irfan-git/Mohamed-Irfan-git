@@ -1,11 +1,11 @@
 ```text
-   __  __                 _         _    _____        __ _           
-  |  \/  | ___  _ __  ___| |_ _   _| | _|_   _|__  __/ _(_)_ __ ___  
-  | |\/| |/ _ \| '_ \/ __| __| | | | |/ / | |/ _ \/ _` | | '_ ` _ \ 
-  | |  | | (_) | | | \__ \ |_| |_| |   <  | |  __/ (_| | | | | | | |
-  |_|  |_|\___/|_| |_|___/\__|\__,_|_|\_\ |_|\___|\__,_|_|_| |_| |_|
+ __  __           _              _     _        ___        _             
+|  \/  | ___   __| | ___   ___  | |__ (_)_ __  / _ \ _ __ (_)_ __   __ _ 
+| |\/| |/ _ \ / _` |/ _ \ / _ \ | '_ \| | '_ \| | | | '_ \| | '_ \ / _` |
+| |  | | (_) | (_| | (_) |  __/ | |_) | | | | | |_| | | | | | | | | (_| |
+|_|  |_|\___/ \__,_|\___/ \___| |_.__/|_|_| |_|\___/|_| |_|_|_| |_|\__, |
+                                                                  |___/ 
 ```
-
 
 # Mohamed Irfan
 
@@ -22,8 +22,8 @@ Building user-centric software for web, mobile, and desktop.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" alt="Go" width="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" alt="Rust" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="30"/>
@@ -49,7 +49,7 @@ Building user-centric software for web, mobile, and desktop.
 ## 🚀 Current Focus
 
 - Advanced **Java** for desktop applications  
-- **Dart** for mobile development  
+- **Rust** for system-level programming  
 - **Spring Boot** & **Microservices** (Kafka, Kubernetes)  
 - Problem solving on **LeetCode**
 

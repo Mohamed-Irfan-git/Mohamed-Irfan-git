@@ -1,9 +1,10 @@
-
-   ___       _                  _     _      ___        _             
-  | _ )_  _ | |__  ___  _ _  __| | __| |___ / __| __ _ | |_  ___  _ _ 
-  | _ \ || || '_ \/ -_)| '_|/ _` |/ _` / -_)\__ \/ _` ||  _|/ -_)| '_|
-  |___/\_,_||_.__/\___||_|  \__,_|\__,_\___||___/\__,_| \__|\___||_|  
-                                                                      
+```text
+   __  __                 _         _    _____        __ _           
+  |  \/  | ___  _ __  ___| |_ _   _| | _|_   _|__  __/ _(_)_ __ ___  
+  | |\/| |/ _ \| '_ \/ __| __| | | | |/ / | |/ _ \/ _` | | '_ ` _ \ 
+  | |  | | (_) | | | \__ \ |_| |_| |   <  | |  __/ (_| | | | | | | |
+  |_|  |_|\___/|_| |_|___/\__|\__,_|_|\_\ |_|\___|\__,_|_|_| |_| |_|
+```
 
 
 # Mohamed Irfan
@@ -47,9 +48,9 @@ Building user-centric software for web, mobile, and desktop.
 
 ## 🚀 Current Focus
 
-- Advanced **Java** for desktop applications
-- **Dart** for mobile development
-- **Spring Boot** & **Microservices** (Kafka, Kubernetes)
+- Advanced **Java** for desktop applications  
+- **Dart** for mobile development  
+- **Spring Boot** & **Microservices** (Kafka, Kubernetes)  
 - Problem solving on **LeetCode**
 
 ---

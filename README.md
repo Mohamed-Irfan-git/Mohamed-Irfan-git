@@ -57,7 +57,7 @@
 </p>
 
 
-
+<!--
 ## 🚀 Current Focus
 
 - Advanced <b>Java</b> for desktop applications  
@@ -67,12 +67,14 @@
 
 
 ## 🌟 Featured Projects
-
+-->
+<div align="center">
 <div align="center">
   <a href="https://github.com/Mohamed-Irfan-git?tab=repositories&q=&type=&language=&sort=stargazers">
     <img src="https://github-profile-trophy.vercel.app/?username=Mohamed-Irfan-git&theme=flat&margin-w=15&margin-h=15&column=7" alt="Trophy"/>
   </a>
 </div>
+<div>
 
 
 

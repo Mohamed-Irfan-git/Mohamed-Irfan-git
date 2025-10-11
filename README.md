@@ -1,3 +1,12 @@
+<!--
+   ___       _                  _     _      ___        _             
+  | _ )_  _ | |__  ___  _ _  __| | __| |___ / __| __ _ | |_  ___  _ _ 
+  | _ \ || || '_ \/ -_)| '_|/ _` |/ _` / -_)\__ \/ _` ||  _|/ -_)| '_|
+  |___/\_,_||_.__/\___||_|  \__,_|\__,_\___||___/\__,_| \__|\___||_|  
+                                                                      
+A classical header with ASCII art - minimal, elegant.
+-->
+
 # Mohamed Irfan
 
 **BICT Undergraduate @ University of Ruhuna**  
@@ -15,15 +24,12 @@ Building user-centric software for web, mobile, and desktop.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" alt="Go" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" alt="Rust" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="30"/>
   <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" alt="Markdown" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="30"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="30"/>
@@ -43,7 +49,7 @@ Building user-centric software for web, mobile, and desktop.
 ## 🚀 Current Focus
 
 - Advanced **Java** for desktop applications
-- **Flutter** for mobile development
+- **Dart** for mobile development
 - **Spring Boot** & **Microservices** (Kafka, Kubernetes)
 - Problem solving on **LeetCode**
 
@@ -57,4 +63,4 @@ Building user-centric software for web, mobile, and desktop.
 
 ---
 
-<p align="center"><i>Let's connect and create something amazing!</i></p>
+<p align="center"><i>Let's connect and create something meaningful!</i></p>

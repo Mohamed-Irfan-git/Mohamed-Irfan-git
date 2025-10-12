@@ -68,7 +68,7 @@
 
 ## 🌟 Featured Projects
 -->
-
+<!--
 <br>
 <br>
 <div align="center">
@@ -78,6 +78,7 @@
   </a>
 </div>
 <div>
+-->
 
 
 

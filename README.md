@@ -82,7 +82,7 @@
 
 
 
-## 📫 Connect
+<!-- ## 📫 Connect -->
 
 <p align="center">
   <a href="mailto:irfanmt29@gmail.com"><img src="https://img.shields.io/badge/Email-irfanmt29@gmail.com-%234F8EDC?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>

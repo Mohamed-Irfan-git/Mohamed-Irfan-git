@@ -51,10 +51,10 @@
 <br>
 <br>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Mohamed-Irfan-git&show_icons=true&theme=radical&count_private=true" height="170"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Irfan-git&layout=compact&theme=radical&langs_count=8" height="170"/>
-</p>
+</p> -->
 
 
 <!--
